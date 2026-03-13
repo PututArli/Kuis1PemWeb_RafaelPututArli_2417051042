@@ -1,0 +1,28 @@
+.body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background-color: red;
+    text-align: center;
+
+}
+
+.table{
+    display: flex;
+    width: 500px;
+    text-align: center;
+    margin: auto;
+}
+
+p{
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+}
+
+.img{
+    text-align: center;
+    justify-content: center;
+}
